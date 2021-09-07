@@ -1,0 +1,1 @@
+Please visit [this page](https://github.com/darkwebcanary/site/blob/1fb77cd2da14ec83f75d65a1b934365e963db674/bm_Redacted.pdf) to view the write up on Black Matter Ransomware
